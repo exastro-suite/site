@@ -9,8 +9,9 @@ release:
   github_url: https://github.com/exastro-suite/exastro-it-automation
 
 # News & Articles：新しい順に上から書く。tag は News / Article / Event
-# トップページには上から5件、/latest/ には全件を20件ずつページを分けて出す（件数は index.html・latest/index.html の include で変える）
+# トップページには上から5件、/latest/ には全件を10件ずつページを分けて出す（件数は index.html・latest/index.html の include で変える）
 # url はサイト内のページなら / から書く（例：/latest/news/xxx.html）。外部のページは https:// から書くと別タブで開く
+# リンク先がなくなった記事などは url を書かない（リンクにせず、日付・種類・タイトルだけを出す）
 # お知らせの個別ページを作るときは latest/news/<名前>.md を作り、url に /latest/news/<名前>.html と書く
 # （日付と tag は個別ページにもここから表示する。書き方は _layouts/news.html と latest/news/php2shell.md）
 items:
@@ -22,3 +23,173 @@ items:
     tag: News
     title: 2026年10月21日に公開された PHP 本体の脆弱性2件(通称 php2shell)について、Exastro への影響と対応方針をお知らせします。
     url: /latest/news/php2shell.html
+  - date: 2024-12-09
+    tag: Event
+    title: "長期運用を見据えたシステムライフサイクルをデジタル化する自動化術（ITmedia）"
+    url: https://members06.live.itmedia.co.jp/library/Nzc2OTQ%253D?group=OPE2024a
+  - date: 2024-11-27
+    tag: Event
+    title: "あるある事例から見出したクラウドネイティブ開発成功への基盤作り（マイナビ TECH+フォーラム）"
+    url: https://news.mynavi.jp/techplus/lp/2024/enterprise/executiveDX_202410/
+  - date: 2024-10-28
+    tag: Event
+    title: "The Future of OSS and Multi-tenancy: Adapting Architecture for Modern Demands（The Linux Foundation）"
+    url: https://events.linuxfoundation.org/open-source-summit-japan/
+  - date: 2024-08-01
+    tag: Event
+    title: "DX推進のための第一歩、人材不足を解消するための自動化術とは？（マジセミ）"
+    url: https://majisemi.com/e/c/nec-20240801
+  - date: 2024-07-23
+    tag: Event
+    title: "ITトレンドの現在地から紐解く　既存を守り新規を開拓する自動化術（マイナビ TECH+フォーラム）"
+    url: https://news.mynavi.jp/techplus/lp/2024/enterprise/cloud_infrastructure202409/
+  - date: 2024-03-29
+    tag: Article
+    title: "今改めて考える、「日本流DXの勝ち筋」とSIerがもたらす未来（@IT）"
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2403/29/news013.html
+  - date: 2024-03-26
+    tag: Article
+    title: "内製化時代のSIer生存戦略　NECが目指すSIerの次のステップ（@IT）"
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2403/26/news010.html
+  - date: 2023-12-05
+    tag: Article
+    title: "簡素化、自動化、高度化：エンジニアの負担を軽減するためのExastroの活用（NEC）"
+    url: https://jpn.nec.com/oss/community/blog/using-exastro-to-alleviate-engineer-s-burden.html
+  - date: 2023-07-05
+    tag: Article
+    title: "「IT人材不足」がDXの足かせに、堅実なDXの進め方（ITmedia White Paper Download Center）"
+    url: https://wp.techtarget.itmedia.co.jp/contents/74249
+  - date: 2023-07-05
+    tag: Article
+    title: "SoR領域の見直しでデジタル競争力を確保、5社の事例に見る運用自動化の効果（ITmedia White Paper Download Center）"
+    url: https://wp.techtarget.itmedia.co.jp/contents/74250
+  - date: 2023-06-29
+    tag: Article
+    title: "全社的なシステム運用の自動化を実現、プロセス全体をカバーする統合基盤の実力（ITmedia White Paper Download Center）"
+    url: https://wp.techtarget.itmedia.co.jp/contents/74100
+  - date: 2023-06-29
+    tag: Article
+    title: "システム運用の自動化を阻む課題を解決、抜本的な改革に必要な視点とは？（ITmedia White Paper Download Center）"
+    url: https://wp.techtarget.itmedia.co.jp/contents/74099
+  - date: 2023-02-22
+    tag: Article
+    title: "社内のデジタル人材に活躍の場を実績豊富な運用自動化メソッドとは（日経XTECH Special）"
+  - date: 2022-08-01
+    tag: Article
+    title: "ITmedia社の導入事例にExastroの取り組みが掲載されました「システム運用・構築のDXを推進するNEC 社内認知に向けたウェビナー企画を＠ITに任せた理由」（ITmedia）"
+    url: https://app.ferret-one.com/cms/preview/share/c20040822151/case/13?show_draft_template=false&token=ca3502d7-177b-4804-92c6-5882bfd854c7
+  - date: 2022-06-09
+    tag: Article
+    title: "@ITに対談記事が掲載されました「「モード1」の刷新が導く“DXへの道” 効果的な業務効率化を実現する「自動化2.0」、その取り組み方は？ ～NEC、レッドハットの二社が徹底討論～」（ITmedia）"
+    url: https://www.itmedia.co.jp/news/articles/2206/09/news007.html
+  - date: 2022-03-28
+    tag: Article
+    title: "@ITに対談記事が掲載されました「日本企業の「モード2」が進展しない真因と現実的な進め方 ～NEC、レッドハット、HashiCorp三社が徹底討論～」（ITmedia）"
+    url: https://atmarkit.itmedia.co.jp/ait/articles/2203/28/news013.html
+  - date: 2021-12-03
+    tag: Event
+    title: "19th Northeast Asia OSS Promotion Forum にて講演「Exastro Introduction」（OSS推進フォーラム）"
+    url: /latest/news/northeast-asia-oss-forum-2021.html
+  - date: 2021-10-20
+    tag: Event
+    title: "Red Hat Forum 2021 にて講演「老朽化する現行システムへの取り組み方 ～攻めと守りの自動化でROI最大化とOPEX効率化を両立する～」（Red Hat）"
+    url: /latest/news/red-hat-forum-2021.html
+  - date: 2021-09-30
+    tag: Event
+    title: "HashiTalks: 日本 にて講演「「Terraform」と連携して自動構築を実現するシステムライフサイクル効率化支援OSS「Exastro IT Automation」のご紹介」（HashiCorp）"
+    url: /latest/news/hashitalks-japan-2021.html
+  - date: 2021-07-13
+    tag: Event
+    title: "Red Hat Ansible Automates 2021 Japan にて講演「Exastro&Ansibleで切り開く ～「攻めと守りの自動化」とは～」（Red Hat）"
+    url: /latest/news/ansible-automates-2021.html
+  - date: 2021-06-09
+    tag: Event
+    title: "TECH+スペシャルセミナーにて講演「DXの必需品「攻めと守りの自動化」とは」（マイナビニュース）"
+    url: /latest/news/techplus-seminar-2021.html
+  - date: 2021-03-26
+    tag: Event
+    title: "ITmedia DX Summit Vol.7 にて講演「クラウドネイティブの必需品「攻めと守りの自動化」とは」（ITmedia）"
+    url: /latest/news/itmedia-dx-summit-vol7.html
+  - date: 2021-02-17
+    tag: News
+    title: "NEC、ServiceNowを活用したITサービス運用を高度化するソリューションを販売開始（NEC News Room）"
+    url: https://jpn.nec.com/press/202102/20210217_01.html
+  - date: 2020-12-18
+    tag: Article
+    title: "【質問・疑問大募集！】ITの自動化による“真の恩恵”を受けるには「2025年の崖」を乗り越えるためのデジタル戦略において、企業はどう自動化に取り組むべきか?（マイナビニュース）"
+    url: https://news.mynavi.jp/kikaku/nec_exastro-3/
+  - date: 2020-12-09
+    tag: Article
+    title: "「崖」を飛び越えるために必要な技術の「ラスト1ピース」：本気のクラウドネイティブ化で必ずはまる「じゃない方」のシステムの扱い方（ITmedia）"
+    url: https://techtarget.itmedia.co.jp/tt/news/2012/09/news04.html
+  - date: 2020-11-06
+    tag: Article
+    title: "ITの自動化による“真の恩恵”を受けるには IPリーチャビリティがない領域 ─ ネットワーク機器の運用をいかにリモート化＆省力化するべきか?（マイナビニュース）"
+    url: https://news.mynavi.jp/kikaku/nec_exastro-2/
+  - date: 2020-10-12
+    tag: Article
+    title: "「守りの自動化」と「攻めの自動化」を融合：既存システムとクラウドネイティブを別々に自動化していませんか（＠IT Special）"
+    url: https://www.atmarkit.co.jp/ait/articles/2010/19/news003.html
+  - date: 2020-09-14
+    tag: Article
+    title: "Ansibleのメリットを解説! 運用自動化とビジネス追随のためのOSSツールの使い所（ZDNet Japan）"
+    url: https://japan.zdnet.com/paper/30001319/30003913/
+  - date: 2020-09-14
+    tag: Event
+    title: "ITmedia DX Summit Vol.5 にて講演「システム構築・運用の自動化を効率化の手段から攻めの武器に繋げる方法」（ITmedia）"
+    url: /latest/news/itmedia-dx-summit-vol5.html
+  - date: 2020-09-11
+    tag: Event
+    title: "Exastro Webセミナー「システムライフサイクルをデジタル化するExastro活用術」開催"
+    url: /latest/news/exastro-web-seminar-2020.html
+  - date: 2020-09-03
+    tag: Event
+    title: "Red Hat オンラインセミナー「待ったなし \"New Normal時代のDXプラットフォーマー\"」にて講演「Exastro×Ansibleで不確実に強いシステム管理を！」（Red Hat）"
+    url: /latest/news/redhat-online-seminar-2020.html
+  - date: 2020-08-17
+    tag: Article
+    title: "自動化ソリューションの「真の恩恵」は、単なる時間短縮にあらず（マイナビニュース）"
+    url: https://news.mynavi.jp/kikaku/nec_exastro-1/
+  - date: 2020-07-07
+    tag: Event
+    title: "Red Hat Ansible Automates Tokyo 2020 にて講演「ニューノーマル時代、Exastro × Ansibleでシステム構築・運用をどう変えるか？」（Red Hat）"
+    url: /latest/news/ansible-automates-tokyo-2020.html
+  - date: 2020-07-02
+    tag: Event
+    title: "HashiTalks: Japan バーチャルナレッジシェアにて発表「Terraform/Exastroで実現する「ダイナミックな環境」の継続的な整備・運用」"
+    url: /latest/news/hashitalks-japan-2020.html
+  - date: 2020-06-01
+    tag: Article
+    title: "ニューノーマル時代、システム構築・運用をどう変えるか？：システム構築・運用業務をリモートで行うための「5つの条件」（＠IT Special）"
+    url: https://www.atmarkit.co.jp/ait/articles/2006/01/news006.html
+  - date: 2020-03-23
+    tag: Article
+    title: "【特別対談】多くの企業は「どこで」自動化につまずくのか――ZOZOテクノロジーズ 岡氏×NEC 吉田氏（マイナビニュース）"
+    url: https://news.mynavi.jp/kikaku/20200323-990118/
+  - date: 2020-03-23
+    tag: News
+    title: "Exastro Playbook CollectionにApache、IIS、SQL Serverを追加公開"
+    url: https://github.com/exastro-suite/playbook-collection-docs/blob/master/README.ja.md
+  - date: 2020-03-18
+    tag: News
+    title: "Exastro Operation Autonomy Support EngineをOSS公開"
+    url: https://exastro-suite.github.io/oase-docs/downloads_ja.html
+  - date: 2019-12-23
+    tag: Article
+    title: "JEITAソフトウェアエンジニアリング技術ワークショップ2019開催報告（Qiita）"
+    url: /latest/news/jeita-workshop-2019.html
+  - date: 2019-11-21
+    tag: Event
+    title: "第18回北東アジアOSS推進フォーラム（開催地：ソウル）でパネル展示（日本OSS推進フォーラム）"
+    url: /latest/news/northeast-asia-oss-forum-2019.html
+  - date: 2019-10-30
+    tag: Article
+    title: "IT運用の自動化を一歩先へ。OSS & Ansible Playbookが持つ可能性（マイナビニュース）"
+    url: /latest/news/mynavi-ansible-playbook-2019.html
+  - date: 2019-04-25
+    tag: Article
+    title: "オープンハイブリッドクラウドでIT業界を変える――、望月社長がレッドハットの事業戦略を説明（クラウドWatch）※astroll は Exastro の旧称です"
+    url: https://cloud.watch.impress.co.jp/docs/news/1182065.html
+  - date: 2019-04-24
+    tag: Article
+    title: "【NEC】自動化支援ソフトウェア「astroll IT Automation」をOSS化し、業界におけるシステム構築の自動化を推進（NIKKEI）※astroll は Exastro の旧称です"

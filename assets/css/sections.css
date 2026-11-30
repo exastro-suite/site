@@ -1808,6 +1808,29 @@ a.message__card:focus-visible .message__card-photo img {
   overflow-wrap: normal;
 }
 
+/* 本文の先頭の画像（front matter の image。_layouts/news.html）。幅は最大 800px で中央に置く */
+.news-figure {
+  justify-self: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0;
+}
+
+.news-figure__image {
+  display: block;
+}
+
+/* 画像がリンク（講演動画など）のときは、重ねたときに少し明るくする */
+.news-figure__link {
+  display: block;
+  transition: opacity 0.2s;
+}
+
+.news-figure__link:hover,
+.news-figure__link:focus-visible {
+  opacity: 0.85;
+}
+
 /* お知らせ一覧に戻るリンク（本文の下。右寄せ） */
 .message__more.news-back {
   align-self: flex-end;
@@ -2144,6 +2167,26 @@ p.latest__date {
   outline-offset: -2px;
 }
 
+/* リンクのない項目（_data/news.yml で url を書かなかったもの）：タイトルだけ少し暗くし（日付・種類はほかと同じ）、
+   右端の矢印は出さない。ホバーしても変えない（後ろにある .latest__news-link:hover の指定に負けないよう、クラスを2つ重ねて書く） */
+.latest__news-link.latest__news-link--static {
+  padding-right: 0.5rem;
+}
+
+.latest__news-link.latest__news-link--static:hover {
+  opacity: 0.8;
+}
+
+.latest__news-link.latest__news-link--static::after {
+  content: none;
+}
+
+.latest__news-link.latest__news-link--static .latest__news-text,
+.latest__news-link.latest__news-link--static:hover .latest__news-text {
+  color: var(--color-text);
+  opacity: 0.6;
+}
+
 .latest__news-date {
   font-size: 0.8125rem;
   letter-spacing: 0.08em;
@@ -2207,7 +2250,9 @@ p.latest__date {
   translate: 0.2em 0;
 }
 
-/* /latest/：ページを切り替えたとき、一覧の先頭が固定ヘッダーに隠れないようにする */
+/* /latest/：ページを切り替えたとき、一覧の見出しが固定ヘッダーに隠れないようにする
+   （戻り先は見出し。見出しがないときは一覧の先頭。assets/js/main.js の initNewsPager） */
+.latest__news-title,
 .latest__news[data-per-page] {
   scroll-margin-top: calc(var(--header-height) + 1.5rem);
 }

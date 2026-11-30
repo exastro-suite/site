@@ -38,11 +38,20 @@
             {%- if head == "/" %}{% assign href = item.url | relative_url %}{% endif %}
             {%- if item.url contains "://" %}{% assign external = true %}{% endif %}
             <li class="latest__news-item">
+              {%- comment %} url がないもの（リンク先がなくなった記事など）はリンクにせず、日付・種類・タイトルだけを出す {% endcomment %}
+              {%- if item.url %}
               <a class="latest__news-link" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>
+              {%- else %}
+              <div class="latest__news-link latest__news-link--static">
+              {%- endif %}
                 <time class="latest__news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
                 <span class="latest__news-tag">{{ item.tag }}</span>
                 <span class="latest__news-text">{{ item.title }}</span>
+              {%- if item.url %}
               </a>
+              {%- else %}
+              </div>
+              {%- endif %}
             </li>
             {%- endfor %}
           </ul>

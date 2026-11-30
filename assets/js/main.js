@@ -583,6 +583,8 @@ function initNewsPager() {
   const pager = document.querySelector(".latest__pager");
   if (!list || !pager) return;
 
+  // ページを切り替えたときの戻り先。一覧の上の見出しが固定ヘッダーに隠れないよう、見出しから見せる
+  const scrollTarget = list.closest(".latest")?.querySelector(".latest__news-title") || list;
   const items = Array.from(list.children);
   const perPage = Number(list.dataset.perPage);
   const pageCount = Math.ceil(items.length / perPage);
@@ -630,8 +632,8 @@ function initNewsPager() {
     if (page === 1) url.searchParams.delete("page");
     else url.searchParams.set("page", page);
     history.replaceState(null, "", url);
-    // 切り替えたら一覧の先頭へ戻す（固定ヘッダーの分は scroll-margin-top で空ける）
-    list.scrollIntoView({ block: "start" });
+    // 切り替えたら一覧の見出し（News & Articles）へ戻す（固定ヘッダーの分は scroll-margin-top で空ける）
+    scrollTarget.scrollIntoView({ block: "start" });
   });
 }
 
