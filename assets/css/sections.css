@@ -2206,6 +2206,17 @@ p.latest__date {
   color: var(--accentColor100);
 }
 
+/* 種類ごとの色：News は既定のオレンジ、Article はシアン、Event はバイオレット（サイトの青〜紫のパレットに合わせる） */
+.latest__news-tag--article {
+  border-color: var(--color-neon-cyan);
+  color: var(--color-neon-cyan);
+}
+
+.latest__news-tag--event {
+  border-color: var(--color-nebula-violet);
+  color: var(--color-nebula-violet);
+}
+
 .latest__news-text {
   font-size: 1.0625rem;
   line-height: 1.7;
@@ -2296,6 +2307,13 @@ p.latest__date {
   background: var(--accentColor100);
   color: var(--color-void);
   cursor: default;
+}
+
+/* 選択中のページにホバー・フォーカスしても、通常ページ用の色に変わらないよう元の配色を保つ */
+.latest__pager-button[aria-current="page"]:hover:not(:disabled),
+.latest__pager-button[aria-current="page"]:focus-visible {
+  border-color: var(--accentColor100);
+  color: var(--color-void);
 }
 
 .latest__pager-button:disabled {

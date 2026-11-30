@@ -33,7 +33,7 @@ layout: default
         {%- if item %}
         <p class="news-meta">
           <time class="latest__news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-          <span class="latest__news-tag">{{ item.tag }}</span>
+          <span class="latest__news-tag latest__news-tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
         </p>
         {%- endif %}
       </div>

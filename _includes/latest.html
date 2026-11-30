@@ -45,7 +45,7 @@
               <div class="latest__news-link latest__news-link--static">
               {%- endif %}
                 <time class="latest__news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-                <span class="latest__news-tag">{{ item.tag }}</span>
+                <span class="latest__news-tag latest__news-tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
                 <span class="latest__news-text">{{ item.title }}</span>
               {%- if item.url %}
               </a>
