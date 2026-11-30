@@ -585,10 +585,19 @@ function initNewsPager() {
 
   // ページを切り替えたときの戻り先。一覧の上の見出しが固定ヘッダーに隠れないよう、見出しから見せる
   const scrollTarget = list.closest(".latest")?.querySelector(".latest__news-title") || list;
-  const items = Array.from(list.children);
+  const allItems = Array.from(list.children);
   const perPage = Number(list.dataset.perPage);
-  const pageCount = Math.ceil(items.length / perPage);
-  if (!(perPage > 0) || pageCount <= 1) return;
+  if (!(perPage > 0)) return;
+
+  const tabsBox = document.querySelector(".latest__tabs");
+  const tabs = tabsBox ? Array.from(tabsBox.querySelectorAll(".latest__tab")) : [];
+  const params = new URLSearchParams(location.search);
+  const validFilters = tabs.map((tab) => tab.dataset.filter);
+  let filter = validFilters.includes(params.get("type")) ? params.get("type") : "";
+  let items = allItems;
+  let pageCount = 1;
+  let numbers = [];
+  let current = 1;
 
   const makeButton = (label, page, className) => {
     const button = document.createElement("button");
@@ -600,12 +609,25 @@ function initNewsPager() {
   };
   const prev = makeButton(T.prev, 0, "latest__pager-button--prev");
   const next = makeButton(T.next, 0, "latest__pager-button--next");
-  const numbers = [];
-  for (let i = 1; i <= pageCount; i++) numbers.push(makeButton(String(i), i, "latest__pager-button--num"));
-  pager.append(prev, ...numbers, next);
-  pager.hidden = false;
+
+  // 選んだ種類の記事だけを対象にして、ページ送りのボタンを作り直す
+  const applyFilter = () => {
+    items = filter ? allItems.filter((item) => item.dataset.tag === filter) : allItems;
+    allItems.forEach((item) => { item.hidden = true; });
+    pageCount = Math.max(1, Math.ceil(items.length / perPage));
+    numbers = [];
+    for (let i = 1; i <= pageCount; i++) numbers.push(makeButton(String(i), i, "latest__pager-button--num"));
+    pager.replaceChildren(prev, ...numbers, next);
+    pager.hidden = pageCount <= 1;
+    tabs.forEach((tab) => {
+      const selected = tab.dataset.filter === filter;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+    });
+  };
 
   const show = (page) => {
+    current = page;
     items.forEach((item, i) => {
       item.hidden = Math.floor(i / perPage) + 1 !== page;
     });
@@ -619,22 +641,55 @@ function initNewsPager() {
     next.disabled = page === pageCount;
   };
 
-  const params = new URLSearchParams(location.search);
-  const initial = Math.min(pageCount, Math.max(1, Math.floor(Number(params.get("page"))) || 1));
-  show(initial);
+  // 表示中の種類とページを URL（?type= ?page=）に残す
+  const saveState = () => {
+    const url = new URL(location.href);
+    if (filter) url.searchParams.set("type", filter);
+    else url.searchParams.delete("type");
+    if (current === 1) url.searchParams.delete("page");
+    else url.searchParams.set("page", current);
+    history.replaceState(null, "", url);
+  };
+
+  if (tabsBox) tabsBox.hidden = false;
+  applyFilter();
+  show(Math.min(pageCount, Math.max(1, Math.floor(Number(params.get("page"))) || 1)));
 
   pager.addEventListener("click", (e) => {
     const button = e.target.closest(".latest__pager-button");
     if (!button || button.disabled) return;
-    const page = Number(button.dataset.page);
-    show(page);
-    const url = new URL(location.href);
-    if (page === 1) url.searchParams.delete("page");
-    else url.searchParams.set("page", page);
-    history.replaceState(null, "", url);
+    show(Number(button.dataset.page));
+    saveState();
     // 切り替えたら一覧の見出し（News & Articles）へ戻す（固定ヘッダーの分は scroll-margin-top で空ける）
     scrollTarget.scrollIntoView({ block: "start" });
   });
+
+  if (tabsBox) {
+    const select = (tab) => {
+      filter = tab.dataset.filter;
+      applyFilter();
+      show(1);
+      saveState();
+    };
+    tabsBox.addEventListener("click", (e) => {
+      const tab = e.target.closest(".latest__tab");
+      if (tab) select(tab);
+    });
+    // 矢印キー・Home・End でタブを移動する
+    tabsBox.addEventListener("keydown", (e) => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      let to = -1;
+      if (e.key === "ArrowRight") to = (index + 1) % tabs.length;
+      else if (e.key === "ArrowLeft") to = (index - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") to = 0;
+      else if (e.key === "End") to = tabs.length - 1;
+      if (to < 0) return;
+      e.preventDefault();
+      select(tabs[to]);
+      tabs[to].focus();
+    });
+  }
 }
 
 /* ===== お知らせ：最新リリース =====

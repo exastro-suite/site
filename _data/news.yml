@@ -8,7 +8,7 @@ release:
   notes_url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.1
   github_url: https://github.com/exastro-suite/exastro-it-automation
 
-# News & Articles：新しい順に上から書く。tag は News / Article / Event
+# News & Articles：新しい順に上から書く。tag は Release / News / Article / Event（/latest/ ではこの種類ごとにタブで絞り込める）
 # トップページには上から5件、/latest/ には全件を10件ずつページを分けて出す（件数は index.html・latest/index.html の include で変える）
 # url はサイト内のページなら / から書く（例：/latest/news/xxx.html）。外部のページは https:// から書くと別タブで開く
 # リンク先がなくなった記事などは url を書かない（リンクにせず、日付・種類・タイトルだけを出す）
@@ -16,51 +16,51 @@ release:
 # （日付と tag は個別ページにもここから表示する。書き方は _layouts/news.html と latest/news/php2shell.md）
 items:
   - date: 2026-11-30
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.10.1 を 2026年11月30日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.1
   - date: 2026-10-29
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.10.0 を 2026年10月29日 にリリースしました。
-    url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.1
+    url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.0
   - date: 2026-10-23
     tag: News
     title: 2026年10月21日に公開された PHP 本体の脆弱性2件(通称 php2shell)について、Exastro への影響と対応方針をお知らせします。
     url: /latest/news/php2shell.html
   - date: 2026-08-28
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.9.0 を 2026年8月28日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.9.0
   - date: 2026-06-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.8.0 を 2026年6月11日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.8.0
   - date: 2025-12-10
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.7.1 を 2025年12月10日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.7.1
   - date: 2025-12-04
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.7.0 を 2025年12月4日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.7.0
   - date: 2025-09-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.2 を 2025年9月11日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.2
   - date: 2025-09-04
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.1 を 2025年9月4日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.1
   - date: 2025-07-10
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.0 を 2025年7月10日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.0
   - date: 2025-04-01
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.4 を 2025年4月1日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.4
   - date: 2025-01-27
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.3 を 2025年1月27日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.3
   - date: 2024-12-09
@@ -68,7 +68,7 @@ items:
     title: "長期運用を見据えたシステムライフサイクルをデジタル化する自動化術（ITmedia）"
     url: https://members06.live.itmedia.co.jp/library/Nzc2OTQ%253D?group=OPE2024a
   - date: 2024-12-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.2 を 2024年12月9日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.2
   - date: 2024-11-27
@@ -76,7 +76,7 @@ items:
     title: "あるある事例から見出したクラウドネイティブ開発成功への基盤作り（マイナビ TECH+フォーラム）"
     url: https://news.mynavi.jp/techplus/lp/2024/enterprise/executiveDX_202410/
   - date: 2024-11-14
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.1 を 2024年11月14日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.1
   - date: 2024-10-28
@@ -84,7 +84,7 @@ items:
     title: "The Future of OSS and Multi-tenancy: Adapting Architecture for Modern Demands（The Linux Foundation）"
     url: https://events.linuxfoundation.org/open-source-summit-japan/
   - date: 2024-10-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.0 を 2024年10月11日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.0
   - date: 2024-08-01
@@ -92,7 +92,7 @@ items:
     title: "DX推進のための第一歩、人材不足を解消するための自動化術とは？（マジセミ）"
     url: https://majisemi.com/e/c/nec-20240801
   - date: 2024-07-31
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.2 を 2024年7月31日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.2
   - date: 2024-07-23
@@ -100,11 +100,11 @@ items:
     title: "ITトレンドの現在地から紐解く　既存を守り新規を開拓する自動化術（マイナビ TECH+フォーラム）"
     url: https://news.mynavi.jp/techplus/lp/2024/enterprise/cloud_infrastructure202409/
   - date: 2024-07-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.1 を 2024年7月9日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.1
   - date: 2024-04-12
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.0 を 2024年4月12日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.0
   - date: 2024-03-29
@@ -116,11 +116,11 @@ items:
     title: "内製化時代のSIer生存戦略　NECが目指すSIerの次のステップ（@IT）"
     url: https://atmarkit.itmedia.co.jp/ait/articles/2403/26/news010.html
   - date: 2024-02-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.3.0 を 2024年2月9日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.3.0
   - date: 2023-12-20
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.2.1 を 2023年12月20日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.2.1
   - date: 2023-12-05
@@ -128,11 +128,11 @@ items:
     title: "簡素化、自動化、高度化：エンジニアの負担を軽減するためのExastroの活用（NEC）"
     url: https://jpn.nec.com/oss/community/blog/using-exastro-to-alleviate-engineer-s-burden.html
   - date: 2023-10-18
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.2.0 を 2023年10月18日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.2.0
   - date: 2023-09-08
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.2 を 2023年9月8日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.2
   - date: 2023-07-05
@@ -152,42 +152,42 @@ items:
     title: "システム運用の自動化を阻む課題を解決、抜本的な改革に必要な視点とは？（ITmedia White Paper Download Center）"
     url: https://wp.techtarget.itmedia.co.jp/contents/74099
   - date: 2023-06-23
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.1 を 2023年6月23日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.1
   - date: 2023-05-19
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.0 を 2023年5月19日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.0
   - date: 2023-04-12
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.6 を 2023年4月12日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.6
   - date: 2023-03-29
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.5 を 2023年3月29日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.5
   - date: 2023-02-22
     tag: Article
     title: "社内のデジタル人材に活躍の場を実績豊富な運用自動化メソッドとは（日経XTECH Special）"
   - date: 2023-02-22
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.4 を 2023年2月22日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.4
   - date: 2023-02-15
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.3 を 2023年2月15日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.3
   - date: 2022-12-02
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.2 を 2022年12月2日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.2
   - date: 2022-10-27
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.1 を 2022年10月27日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.1
   - date: 2022-10-19
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.0 を 2022年10月19日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.0
   - date: 2022-08-01

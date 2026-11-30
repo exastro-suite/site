@@ -2217,6 +2217,12 @@ p.latest__date {
   color: var(--color-nebula-violet);
 }
 
+/* Release はティール */
+.latest__news-tag--release {
+  border-color: var(--color-plasma-teal);
+  color: var(--color-plasma-teal);
+}
+
 .latest__news-text {
   font-size: 1.0625rem;
   line-height: 1.7;
@@ -2259,6 +2265,54 @@ p.latest__date {
 .latest__news-more:hover .latest__news-more-arrow,
 .latest__news-more:focus-visible .latest__news-more-arrow {
   translate: 0.2em 0;
+}
+
+/* /latest/：種類の切り替えタブ（タイトルと一覧の間。assets/js/main.js の initNewsPager） */
+.latest__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin: 0 0 0.75rem;
+}
+
+.latest__tabs[hidden] {
+  display: none;
+}
+
+.latest__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.125rem 0.75rem;
+  border: 1px solid var(--mainColor60);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.3);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--mainColor60);
+  cursor: pointer;
+  transition: border-color 0.3s, color 0.3s, background-color 0.3s;
+}
+
+.latest__tab:hover,
+.latest__tab:focus-visible {
+  border-color: var(--mainColor40);
+  color: var(--mainColor40);
+}
+
+.latest__tab[aria-selected="true"] {
+  border-color: var(--accentColor100);
+  background: var(--accentColor100);
+  color: var(--color-void);
+  cursor: default;
+}
+
+.latest__tab-count {
+  font-size: 0.6875rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
 }
 
 /* /latest/：ページを切り替えたとき、一覧の見出しが固定ヘッダーに隠れないようにする

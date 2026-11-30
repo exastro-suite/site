@@ -1,11 +1,11 @@
 # 英語版のお知らせ（日本語版は _data/news.yml）。最新リリースは日本語版と同じ
 items:
   - date: 2026-11-30
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.10.1 was released on November 30, 2026.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.1
   - date: 2026-10-29
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.10.0 was released on October 29, 2026.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.10.0
   - date: 2026-10-23
@@ -13,114 +13,114 @@ items:
     title: Two PHP vulnerabilities known as php2shell were disclosed on October 21, 2026. This notice describes their impact on Exastro and our response.
     url: /en/latest/news/php2shell.html
   - date: 2026-08-28
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.9.0 was released on August 28, 2026.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.9.0
   - date: 2026-06-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.8.0 was released on June 11, 2026.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.8.0
   - date: 2025-12-10
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.7.1 was released on December 10, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.7.1
   - date: 2025-12-04
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.7.0 was released on December 4, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.7.0
   - date: 2025-09-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.2 was released on September 11, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.2
   - date: 2025-09-04
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.1 was released on September 4, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.1
   - date: 2025-07-10
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.6.0 was released on July 10, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.0
   - date: 2025-04-01
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.4 was released on April 1, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.4
   - date: 2025-01-27
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.3 was released on January 27, 2025.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.3
   - date: 2024-12-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.2 was released on December 9, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.2
   - date: 2024-11-14
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.1 was released on November 14, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.1
   - date: 2024-10-11
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.5.0 was released on October 11, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.0
   - date: 2024-07-31
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.2 was released on July 31, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.2
   - date: 2024-07-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.1 was released on July 9, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.1
   - date: 2024-04-12
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.4.0 was released on April 12, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.4.0
   - date: 2024-02-09
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.3.0 was released on February 9, 2024.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.3.0
   - date: 2023-12-20
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.2.1 was released on December 20, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.2.1
   - date: 2023-10-18
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.2.0 was released on October 18, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.2.0
   - date: 2023-09-08
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.2 was released on September 8, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.2
   - date: 2023-06-23
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.1 was released on June 23, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.1
   - date: 2023-05-19
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.1.0 was released on May 19, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.1.0
   - date: 2023-04-12
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.6 was released on April 12, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.6
   - date: 2023-03-29
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.5 was released on March 29, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.5
   - date: 2023-02-22
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.4 was released on February 22, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.4
   - date: 2023-02-15
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.3 was released on February 15, 2023.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.3
   - date: 2022-12-02
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.2 was released on December 2, 2022.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.2
   - date: 2022-10-27
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.1 was released on October 27, 2022.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.1
   - date: 2022-10-19
-    tag: News
+    tag: Release
     title: Exastro IT Automation 2.0.0 was released on October 19, 2022.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.0.0
