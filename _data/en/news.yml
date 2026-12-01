@@ -20,6 +20,10 @@ items:
     tag: Release
     title: Exastro IT Automation 2.8.0 was released on June 11, 2026.
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.8.0
+  - date: 2026-04-16
+    tag: Article
+    title: "Exastro IT Automation is now listed in the Red Hat Ecosystem Catalog (Red Hat)"
+    url: https://catalog.redhat.com/en/solutions/detail/6a54ebf51d2438938f5ca673
   - date: 2025-12-10
     tag: Release
     title: Exastro IT Automation 2.7.1 was released on December 10, 2025.

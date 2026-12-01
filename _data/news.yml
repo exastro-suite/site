@@ -27,6 +27,10 @@ items:
     tag: News
     title: 2026年10月21日に公開された PHP 本体の脆弱性2件(通称 php2shell)について、Exastro への影響と対応方針をお知らせします。
     url: /latest/news/php2shell.html
+  - date: 2026-09-04
+    tag: Article
+    title: "NEC、AI時代の脆弱性対策サービス「BluStellar Intelligent Managed Service」を発表（クラウド Watch）"
+    url: https://cloud.watch.impress.co.jp/docs/news/2138041.html
   - date: 2026-08-28
     tag: Release
     title: Exastro IT Automation 2.9.0 を 2026年8月28日 にリリースしました。
@@ -35,10 +39,26 @@ items:
     tag: Release
     title: Exastro IT Automation 2.8.0 を 2026年6月11日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.8.0
+  - date: 2026-04-16
+    tag: Article
+    title: "Red Hat Ecosystem Catalog に「Exastro IT Automation」が掲載されました（Red Hat）"
+    url: https://catalog.redhat.com/en/solutions/detail/6a54ebf470f6605cfda7ec9c
+  - date: 2026-03-11
+    tag: Event
+    title: "運用保守中心のIT予算を“戦略的IT投資”へ ～「運用DX」でITの主導権を取り戻す～（ITmedia イベント）"
+    url: https://members02.live.itmedia.co.jp/library/OTc4NjY%253D?group=NEC260311&np_source=NEC260311_nec01
+  - date: 2026-02-16
+    tag: Article
+    title: "“運用8割”のIT予算から脱却するには？ 攻めのITを取り戻す「運用DX」実践術（ITmedia エンタープライズ）"
+    url: https://www.itmedia.co.jp/enterprise/articles/2602/16/news005.html
   - date: 2025-12-10
     tag: Release
     title: Exastro IT Automation 2.7.1 を 2025年12月10日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.7.1
+  - date: 2025-12-04
+    tag: Article
+    title: "変化に強い企業へ導く「運用DX」…最新事例を交えて概説 / 脇谷 徹（日本電気株式会社）"
+    url: https://www.okinawaopendays.com/post/1204-8
   - date: 2025-12-04
     tag: Release
     title: Exastro IT Automation 2.7.0 を 2025年12月4日 にリリースしました。
@@ -51,14 +71,30 @@ items:
     tag: Release
     title: Exastro IT Automation 2.6.1 を 2025年9月4日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.1
+  - date: 2025-07-28
+    tag: Event
+    title: "第1回 NEC金融モダナイゼーションセミナー（NEC）"
+    url: https://jpn.nec.com/event/250728modern/index.html
   - date: 2025-07-10
     tag: Release
     title: Exastro IT Automation 2.6.0 を 2025年7月10日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.6.0
+  - date: 2025-06-12
+    tag: Article
+    title: "NECの社内ITが運用の「サイロ化・属人化」から脱却できた“決め手”とは？：実践事例から学ぶ運用自動化／効率化の勘所（TechTargetジャパン）"
+    url: https://techtarget.itmedia.co.jp/tt/article/2506/11/225061101/
   - date: 2025-04-01
     tag: Release
     title: Exastro IT Automation 2.5.4 を 2025年4月1日 にリリースしました。
     url: https://github.com/exastro-suite/exastro-it-automation/releases/tag/2.5.4
+  - date: 2025-03-06
+    tag: Article
+    title: "ITシステム開発の“限界”を経験――そんなNECが導いた自動化メソッドとは：開発、運用などを効率化 5億円超のコスト削減例も（ITmedia エンタープライズ）"
+    url: https://www.itmedia.co.jp/enterprise/articles/2502/28/news014.html
+  - date: 2025-02-21
+    tag: Event
+    title: "＠IT 運用管理セミナー 2025 冬 特別編集版（アイティメディア イベント運営事務局）"
+    url: https://members08.live.itmedia.co.jp/library/ODA4ODY=
   - date: 2025-01-27
     tag: Release
     title: Exastro IT Automation 2.5.3 を 2025年1月27日 にリリースしました。
