@@ -12,6 +12,8 @@ ja:
   sns_label: SNS
   notice_label: お知らせ
   notice_text: Exastro IT Automation のリリース情報はこちら
+  notice_release: "{product} {version} を {date} にリリースしました。"
+  notice_date_format: "%Y年%-m月%-d日"
   cookie_label: クッキーの使用について
   cookie_text: 当サイトでは、サービス向上、アクセス状況計測、広告配信などのためにクッキーを使用しています。
   cookie_link: 個人情報保護について
@@ -51,6 +53,8 @@ en:
   sns_label: SNS
   notice_label: News
   notice_text: Release information for Exastro IT Automation
+  notice_release: "{product} {version} was released on {date}."
+  notice_date_format: "%B %-d, %Y"
   cookie_label: About the use of cookies
   cookie_text: This site uses cookies for service improvement, access analytics, and advertising.
   cookie_link: Privacy Policy

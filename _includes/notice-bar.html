@@ -1,8 +1,16 @@
-  <!-- お知らせ（最新リリースの日付は assets/js/main.js で GitHub から取得）
+  <!-- お知らせ（最新リリースは _data/news.yml の release から表示）
        html.is-notice-pending の間は下に隠しておき、クッキーの告知が閉じたら出す（initCookieNotice） -->
+  {%- assign release = site.data.news.release %}
+  {%- if release.date %}
+    {%- assign release_date = release.date | date: t.notice_date_format %}
+    {%- assign release_version = release.version | remove_first: "v" %}
+    {%- assign notice_text = t.notice_release | replace: "{product}", release.product | replace: "{version}", release_version | replace: "{date}", release_date %}
+  {%- else %}
+    {%- assign notice_text = t.notice_text %}
+  {%- endif %}
   <aside class="notice-bar" aria-label="{{ t.notice_label }}">
     <a class="notice-bar__link" href="https://github.com/exastro-suite/exastro-it-automation/releases" target="_blank" rel="noopener">
       <span class="notice-bar__label">NEWS</span>
-      <span class="notice-bar__text">{{ t.notice_text }}</span>
+      <span class="notice-bar__text">{{ notice_text }}</span>
     </a>
   </aside>
