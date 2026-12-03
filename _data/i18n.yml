@@ -36,6 +36,8 @@ ja:
   news_back: お知らせ一覧に戻る
   breadcrumb_label: 現在地
   pager_label: お知らせのページ送り
+  tabs_label: お知らせの種類
+  tab_all: すべて
   og_locale: ja_JP
 en:
   logo_label: Back to Exastro top
@@ -73,4 +75,6 @@ en:
   news_back: Back to all news
   breadcrumb_label: Breadcrumb
   pager_label: News pagination
+  tabs_label: News type
+  tab_all: All
   og_locale: en_US

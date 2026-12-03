@@ -6,6 +6,9 @@ layout: default
   front matter：
     title        ページの見出し（ブラウザのタイトルにも使う）
     description  ページの説明文
+    image        本文の先頭に出す画像（省略できる。例：/assets/images/news/xxx.jpg）
+    image_alt    画像の代替テキスト（省略するとタイトル）
+    image_link   画像のリンク先（省略できる。講演動画など。別タブで開く）
   日付と種類（tag）は _data/news.yml の items から、url がこのページのものを探して読む
   （news.yml の url には /latest/news/<名前>.html と書く）。
   本文は Markdown で書く。最初の「## 見出し」までが導入、以降は「## 見出し」ごとに区切って表示する。
@@ -30,13 +33,21 @@ layout: default
         {%- if item %}
         <p class="news-meta">
           <time class="latest__news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-          <span class="latest__news-tag">{{ item.tag }}</span>
+          <span class="latest__news-tag latest__news-tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
         </p>
         {%- endif %}
       </div>
       <div class="section__body">
         <!-- お知らせの本文（パネル・見出しは開発者メッセージの本文と共通。表やコードの見た目は assets/css/sections.css の .news-article） -->
         <article class="message-article news-article">
+          {%- if page.image %}
+          <!-- 本文の先頭の画像（front matter の image） -->
+          <figure class="news-figure">
+            {%- if page.image_link %}<a class="news-figure__link" href="{{ page.image_link }}" target="_blank" rel="noopener">{% endif -%}
+            <img class="message-article__image news-figure__image" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
+            {%- if page.image_link %}</a>{% endif %}
+          </figure>
+          {%- endif %}
           {%- assign blocks = content | replace: "<h3>", '<h3 class="message-article__subheading">' | split: "<h2>" %}
           {%- for block in blocks %}
             {%- if forloop.first %}

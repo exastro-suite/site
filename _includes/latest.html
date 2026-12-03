@@ -29,6 +29,19 @@
 
           <!-- 記事・ニュースへのリンク（_data/news.yml の items を足すだけで増やせる） -->
           <h4 class="latest__news-title">News &amp; Articles</h4>
+          {%- if include.per_page %}
+          <!-- 種類ごとの切り替えタブ（assets/js/main.js の initNewsPager が動かす。JS が動かないときは出さず、全件を並べる） -->
+          <div class="latest__tabs" role="tablist" aria-label="{{ t.tabs_label }}" hidden>
+            <button type="button" class="latest__tab" role="tab" data-filter="" aria-selected="true">{{ t.tab_all }}<span class="latest__tab-count">{{ news_all.size }}</span></button>
+            {%- assign kinds = "Release,News,Article,Event" | split: "," %}
+            {%- for kind in kinds %}
+            {%- assign kind_items = news_all | where: "tag", kind %}
+            {%- if kind_items.size > 0 %}
+            <button type="button" class="latest__tab" role="tab" data-filter="{{ kind }}" aria-selected="false">{{ kind }}<span class="latest__tab-count">{{ kind_items.size }}</span></button>
+            {%- endif %}
+            {%- endfor %}
+          </div>
+          {%- endif %}
           <ul class="latest__news"{% if include.per_page %} data-per-page="{{ include.per_page }}"{% endif %}>
             {%- for item in news_items %}
             {%- comment %} サイト内のページ（/ から書いたもの）はそのまま、外部のページは別タブで開く {% endcomment %}
@@ -37,12 +50,21 @@
             {%- assign external = false %}
             {%- if head == "/" %}{% assign href = item.url | relative_url %}{% endif %}
             {%- if item.url contains "://" %}{% assign external = true %}{% endif %}
-            <li class="latest__news-item">
+            <li class="latest__news-item" data-tag="{{ item.tag }}">
+              {%- comment %} url がないもの（リンク先がなくなった記事など）はリンクにせず、日付・種類・タイトルだけを出す {% endcomment %}
+              {%- if item.url %}
               <a class="latest__news-link" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>
+              {%- else %}
+              <div class="latest__news-link latest__news-link--static">
+              {%- endif %}
                 <time class="latest__news-date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-                <span class="latest__news-tag">{{ item.tag }}</span>
+                <span class="latest__news-tag latest__news-tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
                 <span class="latest__news-text">{{ item.title }}</span>
+              {%- if item.url %}
               </a>
+              {%- else %}
+              </div>
+              {%- endif %}
             </li>
             {%- endfor %}
           </ul>
