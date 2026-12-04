@@ -693,26 +693,35 @@ function initNewsPager() {
 }
 
 /* ===== お知らせ：最新リリース =====
- * GitHub の API から最新リリースのバージョンと公開日を取得して表示する。
- * 取得できなかった場合は HTML に書いた文言（リリースページへのリンク）のまま。
+ * 現在は _data/news.yml の release を Jekyll が出力しているため、この関数は何も書き換えない。
+ * （手動指定・GitHub API からの自動取得のコードはどちらもコメントアウト中）
  */
 function initReleaseNotice() {
-  const text = document.querySelector(".notice-bar__text");
-  if (!text) return;
+  // const text = document.querySelector(".notice-bar__text");
+  // if (!text) return;
 
-  const API_URL = "https://api.github.com/repos/exastro-suite/exastro-it-automation/releases/latest";
-  fetch(API_URL, { headers: { Accept: "application/vnd.github+json" } })
-    .then((response) => {
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      return response.json();
-    })
-    .then((release) => {
-      const date = new Date(release.published_at);
-      if (!release.tag_name || Number.isNaN(date.getTime())) return;
-      const published = date.toLocaleDateString(T.dateLocale, { year: "numeric", month: "long", day: "numeric" });
-      text.textContent = T.releaseNotice(release.tag_name, published);
-    })
-    .catch((error) => console.warn(T.releaseFailed, error));
+  // お知らせの文言は Jekyll 側（_includes/notice-bar.html）が _data/news.yml の release から出力する。
+  // 以下の JS での書き換えは使わない（あとで使うかもしれないのでコメントアウト）
+  // // 手動指定：バージョンと日付はここを書き換える（月は 1〜12）
+  // const RELEASE = { version: "2.10.1", year: 2026, month: 11, day: 30 };
+  // const published = new Date(RELEASE.year, RELEASE.month - 1, RELEASE.day)
+  //   .toLocaleDateString(T.dateLocale, { year: "numeric", month: "long", day: "numeric" });
+  // text.textContent = T.releaseNotice(RELEASE.version, published);
+
+  // --- 以下は GitHub API から自動取得していた処理（あとで使うかもしれないのでコメントアウト） ---
+  // const API_URL = "https://api.github.com/repos/exastro-suite/exastro-it-automation/releases/latest";
+  // fetch(API_URL, { headers: { Accept: "application/vnd.github+json" } })
+  //   .then((response) => {
+  //     if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  //     return response.json();
+  //   })
+  //   .then((release) => {
+  //     const date = new Date(release.published_at);
+  //     if (!release.tag_name || Number.isNaN(date.getTime())) return;
+  //     const published = date.toLocaleDateString(T.dateLocale, { year: "numeric", month: "long", day: "numeric" });
+  //     text.textContent = T.releaseNotice(release.tag_name, published);
+  //   })
+  //   .catch((error) => console.warn(T.releaseFailed, error));
 }
 
 /* ===== スクロール位置のメモリ =====
