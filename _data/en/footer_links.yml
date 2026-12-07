@@ -14,7 +14,7 @@
     - title: Learn
       url: https://ita-docs.exastro.org/en/{version}/learn/
     - title: Documents
-      url: https://ita-docs.exastro.org/
+      url: https://ita-docs.exastro.org/en/{version}/index.html
     - title: Templates
       url: https://ita-docs.exastro.org/en/{version}/templates/index.html
 
