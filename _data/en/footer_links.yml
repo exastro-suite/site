@@ -6,17 +6,17 @@
     - title: Home
       url: https://ita.exastro.org/
     - title: Install
-      url: https://ita-docs.exastro.org/ja/{version}/installation/
+      url: https://ita-docs.exastro.org/en/{version}/installation/
     - title: Manual
-      url: https://ita-docs.exastro.org/ja/{version}/manuals/
+      url: https://ita-docs.exastro.org/en/{version}/manuals/
     - title: Quickstart
-      url: https://ita-docs.exastro.org/ja/{version}/learn/quickstart/index.html
+      url: https://ita-docs.exastro.org/en/{version}/learn/quickstart/index.html
     - title: Learn
-      url: https://ita-docs.exastro.org/ja/{version}/learn/
+      url: https://ita-docs.exastro.org/en/{version}/learn/
     - title: Documents
-      url: https://ita-docs.exastro.org/
+      url: https://ita-docs.exastro.org/en/{version}/index.html
     - title: Templates
-      url: https://ita-docs.exastro.org/ja/{version}/templates/index.html
+      url: https://ita-docs.exastro.org/en/{version}/templates/index.html
 
 - title: Playbook Collection
   links:
