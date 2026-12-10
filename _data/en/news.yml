@@ -1,5 +1,9 @@
 # 英語版のお知らせ（日本語版は _data/news.yml）。最新リリースは日本語版と同じ
 items:
+  - date: 2026-12-07
+    tag: News
+    title: A case study of designing, building and operating a hybrid system spanning AWS and on-premises with the AI Assistant feature has been published.
+    url: https://ita-docs.exastro.org/en/2.10/kb/ai_assistant/introduction/index.html
   - date: 2026-11-30
     tag: Release
     title: Exastro IT Automation 2.10.1 was released on November 30, 2026.
