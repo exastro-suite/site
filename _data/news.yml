@@ -17,7 +17,7 @@ release:
 items:
   - date: 2026-12-07
     tag: News
-    title: AIアシスタント機能で、ハイブリッド構成システムを設計・構築・運用した事例を公開しました。
+    title: AIアシスタント機能で、AWSとオンプレミスのハイブリッド構成システムを設計・構築・運用した事例を公開しました。
     url: https://ita-docs.exastro.org/ja/2.10/kb/ai_assistant/introduction/index.html
   - date: 2026-11-30
     tag: Release
