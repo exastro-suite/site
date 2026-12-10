@@ -15,6 +15,10 @@ release:
 # お知らせの個別ページを作るときは latest/news/<名前>.md を作り、url に /latest/news/<名前>.html と書く
 # （日付と tag は個別ページにもここから表示する。書き方は _layouts/news.html と latest/news/php2shell.md）
 items:
+  - date: 2026-12-07
+    tag: News
+    title: AIアシスタント機能で、ハイブリッド構成システムを設計・構築・運用した事例を公開しました。
+    url: https://ita-docs.exastro.org/ja/2.10/kb/ai_assistant/introduction/index.html
   - date: 2026-11-30
     tag: Release
     title: Exastro IT Automation 2.10.1 を 2026年11月30日 にリリースしました。

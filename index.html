@@ -37,10 +37,10 @@ scroll_meter: true
           </div>
         </div>
       </div>
-      <!-- 重要なお知らせ：下端のお知らせ（.notice-bar）の上に少し離して置く -->
-      <a class="hero__alert" href="{{ '/latest/news/php2shell.html' | relative_url }}">
-        <span class="hero__alert-label">重要</span>
-        <span class="hero__alert-text">PHP の脆弱性「php2shell」(CVE-2026-109618 / CVE-2026-109619) と Exastro への影響について</span>
+      <!-- 重要なお知らせ（赤にするときは hero__alert--info を外す）：下端のお知らせ（.notice-bar）の上に少し離して置く -->
+      <a class="hero__alert hero__alert--info" href="https://ita-docs.exastro.org/ja/2.10/kb/ai_assistant/introduction/index.html" target="_blank" rel="noopener">
+        <span class="hero__alert-label">お知らせ</span>
+        <span class="hero__alert-text">AIアシスタント機能で、ハイブリッド構成システムを設計・構築・運用した事例を公開</span>
         <span class="hero__alert-arrow" aria-hidden="true"></span>
       </a>
       <!-- 読み込み中の表示：中身を隠している間（html.is-hero-pending）だけ出す -->
