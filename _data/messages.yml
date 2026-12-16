@@ -26,8 +26,7 @@
 
 - id: agenticAi
   product: Agentic AI for Exastro
-  catch: coming soon
-  class: message__item--coming-soon
-  # name: #
+  catch: 話しかけて始めるExastro
+  name: 塩田 聡
   photo: /assets/images/message/message-agentic-ai.jpg
-  # url: https://www.exastro.org/message/epoch.html
+  url: /message/agentic_ai.html
