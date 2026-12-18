@@ -593,7 +593,7 @@ body {
 .breadcrumb__list li + li::before {
   content: "/";
   margin-inline: 0.5rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
 }
 
 .breadcrumb__link {
