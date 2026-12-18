@@ -27,8 +27,8 @@
 
 - id: agenticAi
   product: Exastro Agentic AI
-  catch: coming soon
-  class: message__item--coming-soon
-  # name: #
-  photo: /assets/images/message/message-agentic-ai.jpg
-  # url: https://www.exastro.org/message/epoch.html
+  catch: Chatting is your first step into Exastro.
+  # class: message__item--coming-soon
+  name: Satoshi Shiota
+  photo: /assets/images/message/message-shiota.jpg
+  url: /en/message/agentic_ai.html

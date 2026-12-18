@@ -1,6 +1,7 @@
 ---
 layout: message
 message_id: agenticAi
+alternate_url: /en/message/agentic_ai.html
 title: "Exastro Agentic AI | 開発者メッセージ"
 description: "話しかけて始めるExastro。Exastro Agentic AIの開発者が、AIアシスタントに込めた思いと、開発で向き合ってきたことを語ります。"
 ---
