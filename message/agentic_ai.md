@@ -1,8 +1,8 @@
 ---
 layout: message
 message_id: agenticAi
-title: "Agentic AI for Exastro | 開発者メッセージ"
-description: "話しかけて始めるExastro。Agentic AI for Exastroの開発者が、AIアシスタントに込めた思いと、開発で向き合ってきたことを語ります。"
+title: "Exastro Agentic AI | 開発者メッセージ"
+description: "話しかけて始めるExastro。Exastro Agentic AIの開発者が、AIアシスタントに込めた思いと、開発で向き合ってきたことを語ります。"
 ---
 ## Exastroの知識がなくても頼めるように
 
